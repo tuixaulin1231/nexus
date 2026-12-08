@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "versaoMinima": "0.4.7",
-  "ultimaVersao": "0.4.7",
+  "versaoMinima": "0.4.9",
+  "ultimaVersao": "0.4.9",
   "mensagemObrigatoria": "",
   "servidorLicencas": "https://nexus-licencas.nexus-licencas.workers.dev",
   "checkout": {
