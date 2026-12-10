@@ -1,34 +1,34 @@
 {
-  "formato": 1,
-  "versaoMinima": "0.4.9",
-  "ultimaVersao": "0.4.10",
-  "mensagemObrigatoria": "",
-  "servidorLicencas": "https://nexus-licencas.nexus-licencas.workers.dev",
-  "checkout": {
-    "parametroEmail": "",
-    "links": {
-      "pro": {
-        "7d": "https://pay.cakto.com.br/jesjkot",
-        "mensal": "https://pay.cakto.com.br/fcp4tj9_1358108",
-        "anual": "https://pay.cakto.com.br/3bub9eh"
-      },
-      "plus": {
-        "7d": "https://pay.cakto.com.br/83y2rzy",
-        "mensal": "https://pay.cakto.com.br/j3k4mia_1358145",
-        "anual": "https://pay.cakto.com.br/z6p7dj9"
-      }
-    }
-  },
-  "precos": {
-    "pro": {
-      "7d": 39.9,
-      "mensal": 120,
-      "anual": 997
-    },
-    "plus": {
-      "7d": 69.9,
-      "mensal": 200,
-      "anual": 1697
-    }
-  }
+    "formato":  1,
+    "versaoMinima":  "0.4.11",
+    "ultimaVersao":  "0.4.11",
+    "mensagemObrigatoria":  "Nova versão 0.4.11: aba Thumb na novela, 2ª conta do Flow e correções. Atualize para continuar.",
+    "servidorLicencas":  "https://nexus-licencas.nexus-licencas.workers.dev",
+    "checkout":  {
+                     "parametroEmail":  "",
+                     "links":  {
+                                   "pro":  {
+                                               "7d":  "https://pay.cakto.com.br/jesjkot",
+                                               "mensal":  "https://pay.cakto.com.br/fcp4tj9_1358108",
+                                               "anual":  "https://pay.cakto.com.br/3bub9eh"
+                                           },
+                                   "plus":  {
+                                                "7d":  "https://pay.cakto.com.br/83y2rzy",
+                                                "mensal":  "https://pay.cakto.com.br/j3k4mia_1358145",
+                                                "anual":  "https://pay.cakto.com.br/z6p7dj9"
+                                            }
+                               }
+                 },
+    "precos":  {
+                   "pro":  {
+                               "7d":  39.9,
+                               "mensal":  120,
+                               "anual":  997
+                           },
+                   "plus":  {
+                                "7d":  69.9,
+                                "mensal":  200,
+                                "anual":  1697
+                            }
+               }
 }
