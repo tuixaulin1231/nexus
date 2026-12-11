@@ -1,7 +1,7 @@
 {
     "formato":  1,
     "versaoMinima":  "0.4.11",
-    "ultimaVersao":  "0.4.13",
+    "ultimaVersao":  "0.4.14",
     "mensagemObrigatoria":  "Nova versão 0.4.11: aba Thumb na novela, 2ª conta do Flow e correções. Atualize para continuar.",
     "servidorLicencas":  "https://nexus-licencas.nexus-licencas.workers.dev",
     "checkout":  {
